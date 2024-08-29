@@ -1,3 +1,4 @@
+```markdown
 <!--
 Please remove the `<-` `->` tags at the start and end of this template when you open a PR. Then, make sure you have gone through the checklist. Thanks!
 
@@ -66,3 +67,4 @@ Please remove the `<-` `->` tags at the start and end of this template when you 
 - [ ] Run successfully `doit doc_one –name <projectname>`. It’s better if the project notebook(s) is saved with its outputs (but be sure to clear outputs before committing to the examples repo!) when building the docs. Then open this file in your browser `./builtdocs/index.html` and check how the site looks.
 - [ ] If you’re happy with all the above, open a PR. Reminder, clear notebook outputs before pushing to the PR.
 -->
+```
