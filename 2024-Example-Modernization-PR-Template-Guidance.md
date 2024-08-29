@@ -1,7 +1,3 @@
-```markdown
-<!--
-Please remove the `<-` `->` tags at the start and end of this template when you open a PR. Then, make sure you have gone through the checklist. Thanks!
-
 # Modernizing an example checklist
 
 ## Preliminary checks
